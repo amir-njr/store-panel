@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --gray: #f7f8f8;
+  --light-gray: #eeeeee;
+  --blue: #55a3f0;
+  --dark-gray: #dfdfdf;
+  --red: #f43f5e;
+}
+
+.container {
+  @apply w-[1200px] px-10 mx-auto;
+}
+
+@font-face {
+  font-family: "Kalameh";
+  src:
+    url("./assets/fonts/Kalameh(FaNum)-Regular.ttf") format("truetype"),
+    url("./assets/fonts/Kalameh(FaNum)-Bold.ttf") format("truetype"),
+    url("./assets/fonts/Kalameh(FaNum)-ExtraBold.ttf") format("truetype"),
+    url("./assets/fonts/Kalameh(FaNum)-ExtraLight.ttf") format("truetype"),
+    url("./assets/fonts/Kalameh(FaNum)-Light.ttf") format("truetype"),
+    url("./assets/fonts/Kalameh(FaNum)-Medium.ttf") format("truetype"),
+    url("./assets/fonts/Kalameh(FaNum)-Regular.ttf") format("truetype"),
+    url("./assets/fonts/Kalameh(FaNum)-SemiBold.ttf") format("truetype"),
+    url("./assets/fonts/Kalameh(FaNum)-Thin.ttf") format("truetype");
+
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "Kalameh";
+  @apply bg-[var(--gray)];
+}
+
+button {
+  @apply cursor-pointer;
+}
